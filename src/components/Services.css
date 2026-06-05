@@ -1,0 +1,68 @@
+.services {
+  position: relative;
+  padding: 80px 60px;
+  overflow: hidden;
+}
+
+.services-curve {
+  position: absolute;
+  top: 0; right: 0;
+  width: 400px;
+}
+
+.services-header h2 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 48px;
+}
+
+.services-list {
+  border-top: 1px solid #e0e0e0;
+}
+
+.service-row {
+  display: flex;
+  align-items: center;
+  padding: 28px 0;
+  border-bottom: 1px solid #e0e0e0;
+  gap: 40px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.service-row:hover { background: #fafafa; }
+
+.service-tag {
+  width: 200px;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  color: var(--gray-text);
+  line-height: 1.5;
+}
+
+.service-title {
+  flex: 1;
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.service-arrow {
+  font-size: 1rem;
+  letter-spacing: -2px;
+  color: var(--black);
+  transition: transform 0.2s;
+}
+
+.service-row:hover .service-arrow {
+  transform: translateX(6px);
+}
+
+@media (max-width: 768px) {
+  .services { padding: 60px 24px; }
+  .service-row { flex-wrap: wrap; gap: 8px; }
+  .service-tag { width: 100%; }
+  .service-title { font-size: 1.4rem; }
+}

@@ -1,13 +1,29 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+:root {
+  --black: #111111;
+  --white: #ffffff;
+  --mint: #d4f5d4;       /* newsletter/footer bg */
+  --pink-highlight: #f9c8d4;   /* "changing" word bg */
+  --green-highlight: #c8ecc8;  /* "status"/"today"/"can" word bg */
+  --orange-underline: #f0a500; /* underline accent */
+  --coral: #e8534a;      /* triangles and curve lines */
+  --purple: #7b5ea7;     /* purple drop shape */
+  --gray-text: #666666;
+  --light-bg: #fafafa;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--black);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Syne', sans-serif;
 }
